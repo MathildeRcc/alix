@@ -1,0 +1,97 @@
+# Signale à IndexNow (Bing, Yandex, Seznam, Naver...) les pages du site modifiées, une fois le site en ligne à jour.
+name: IndexNow
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      tout:
+        description: Signaler toutes les pages du sitemap
+        type: boolean
+        default: true
+permissions:
+  contents: read
+  pages: read
+concurrency:
+  group: indexnow
+jobs:
+  signaler:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Signaler les pages
+        env:
+          CLE: 2d593f4906a733ab080668fafc4af075
+          HOTE: itsalix.fr
+          AVANT: ${{ github.event.before }}
+          APRES: ${{ github.sha }}
+          TOUT: ${{ github.event_name == 'workflow_dispatch' && inputs.tout }}
+          DEPOT: ${{ github.repository }}
+          JETON: ${{ github.token }}
+        run: |
+          python3 - <<'EOF'
+          import json, os, re, subprocess, sys, time, urllib.request, urllib.error
+          E = os.environ
+          cle, hote, avant, apres = E['CLE'], E['HOTE'], E.get('AVANT', ''), E['APRES']
+          base = 'https://' + hote
+          if not os.path.exists(cle + '.txt'):
+              print('Fichier de clé ' + cle + '.txt absent du dépôt : rien n\'est signalé.')
+              sys.exit(0)
+          def git(*a):
+              return subprocess.run(['git'] + list(a), capture_output=True, text=True)
+          def url_de(f):
+              if f == 'index.html':
+                  return base + '/'
+              if f.endswith('/index.html'):
+                  return base + '/' + f[:-10]
+              return base + '/' + f[:-5]
+          def sitemap():
+              s = open('sitemap.xml', encoding='utf-8').read() if os.path.exists('sitemap.xml') else ''
+              return re.findall(r'<loc>\s*([^<\s]+)\s*</loc>', s)
+          tout = E.get('TOUT') == 'true' or not avant or set(avant) == {'0'} or git('cat-file', '-e', avant + '^{commit}').returncode != 0
+          urls = []
+          if not tout:
+              for ligne in git('diff', '--name-status', '-M', avant, apres).stdout.splitlines():
+                  champs = ligne.split('\t')
+                  if any(c in (cle + '.txt', '.github/workflows/indexnow.yml') for c in champs[1:]):
+                      tout = True
+                      break
+                  for f in champs[1:]:
+                      if f.endswith('.html') and not f.endswith('404.html') and not f.startswith('.'):
+                          urls.append(url_de(f))
+          if tout:
+              urls = sitemap()
+          urls = [u for u in dict.fromkeys(urls) if u.startswith(base)]
+          if not urls:
+              print('Aucune page modifiée à signaler.')
+              sys.exit(0)
+          # Attendre que GitHub Pages ait publié ce commit (10 minutes au plus).
+          api = 'https://api.github.com/repos/' + E['DEPOT'] + '/pages/builds/latest'
+          for essai in range(40):
+              try:
+                  r = urllib.request.Request(api, headers={'Authorization': 'Bearer ' + E['JETON'], 'Accept': 'application/vnd.github+json'})
+                  b = json.load(urllib.request.urlopen(r, timeout=20))
+                  if b.get('commit') == apres and b.get('status') == 'built':
+                      break
+                  if b.get('status') == 'errored':
+                      sys.exit('La publication GitHub Pages a échoué : rien n\'est signalé.')
+              except Exception as e:
+                  if essai == 0:
+                      print('Suivi de la publication indisponible (' + str(e) + '), attente fixe.')
+                  if essai >= 6:
+                      break
+              time.sleep(15)
+          time.sleep(20)
+          corps = json.dumps({'host': hote, 'key': cle, 'keyLocation': base + '/' + cle + '.txt', 'urlList': urls[:10000]}).encode()
+          req = urllib.request.Request('https://api.indexnow.org/indexnow', data=corps, headers={'Content-Type': 'application/json; charset=utf-8'})
+          try:
+              code = urllib.request.urlopen(req, timeout=30).status
+          except urllib.error.HTTPError as e:
+              code = e.code
+          print('IndexNow a répondu ' + str(code) + ' pour ' + str(len(urls)) + ' adresse(s) :')
+          print('\n'.join(urls))
+          if code not in (200, 202):
+              sys.exit('Signalement refusé (403 : clé non trouvée sur le site ; 422 : adresse hors du site ; 429 : trop d\'envois).')
+          EOF
