@@ -53,22 +53,22 @@
   <url>
     <loc>https://itsalix.fr/blog</loc>
     <lastmod>2026-11-22</lastmod>
-    <!-- texte:dd498fdc70ca -->
+    <!-- texte:f4667ef6e6e1 -->
   </url>
   <url>
     <loc>https://itsalix.fr/articles</loc>
-    <lastmod>2026-11-18</lastmod>
-    <!-- texte:db038500bd38 -->
+    <lastmod>2026-12-01</lastmod>
+    <!-- texte:c8be4dfd4e0c -->
   </url>
   <url>
     <loc>https://itsalix.fr/breves</loc>
-    <lastmod>2026-11-22</lastmod>
-    <!-- texte:a0e4b88e2af9 -->
+    <lastmod>2026-12-01</lastmod>
+    <!-- texte:51785ace2392 -->
   </url>
   <url>
     <loc>https://itsalix.fr/idees-recues</loc>
-    <lastmod>2026-11-18</lastmod>
-    <!-- texte:70dcc2517470 -->
+    <lastmod>2026-12-01</lastmod>
+    <!-- texte:d153fb576a97 -->
   </url>
   <url>
     <loc>https://itsalix.fr/mentions-legales</loc>
@@ -198,12 +198,18 @@
     <loc>https://itsalix.fr/seo-et-geo-ce-qui-change</loc>
     <lastmod>2026-11-13</lastmod>
     <image:image><image:loc>https://itsalix.fr/images/seo-et-geo-ce-qui-change.jpg</image:loc></image:image>
-    <!-- texte:de79a8da01fe -->
+    <!-- texte:0ec46229fb86 -->
   </url>
   <url>
     <loc>https://itsalix.fr/comment-une-ia-decide-de-citer-votre-entreprise</loc>
     <lastmod>2026-11-11</lastmod>
     <image:image><image:loc>https://itsalix.fr/images/comment-une-ia-decide-de-citer.jpg</image:loc></image:image>
     <!-- texte:84a8f019888f -->
+  </url>
+  <url>
+    <loc>https://itsalix.fr/visible-dans-les-ia-avant-noel</loc>
+    <lastmod>2026-12-01</lastmod>
+    <image:image><image:loc>https://itsalix.fr/images/visible-dans-les-ia-avant-noel.jpg</image:loc></image:image>
+    <!-- texte:fb36ec64296c -->
   </url>
 </urlset>
