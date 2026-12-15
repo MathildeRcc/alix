@@ -52,23 +52,23 @@
   </url>
   <url>
     <loc>https://itsalix.fr/blog</loc>
-    <lastmod>2026-11-22</lastmod>
-    <!-- texte:f4667ef6e6e1 -->
+    <lastmod>2026-12-15</lastmod>
+    <!-- texte:028934baff36 -->
   </url>
   <url>
     <loc>https://itsalix.fr/articles</loc>
-    <lastmod>2026-12-01</lastmod>
-    <!-- texte:c8be4dfd4e0c -->
+    <lastmod>2026-12-15</lastmod>
+    <!-- texte:387aa1197309 -->
   </url>
   <url>
     <loc>https://itsalix.fr/breves</loc>
-    <lastmod>2026-12-01</lastmod>
-    <!-- texte:51785ace2392 -->
+    <lastmod>2026-12-15</lastmod>
+    <!-- texte:9b1a1c967e5d -->
   </url>
   <url>
     <loc>https://itsalix.fr/idees-recues</loc>
-    <lastmod>2026-12-01</lastmod>
-    <!-- texte:d153fb576a97 -->
+    <lastmod>2026-12-15</lastmod>
+    <!-- texte:64ad39e4eeed -->
   </url>
   <url>
     <loc>https://itsalix.fr/mentions-legales</loc>
@@ -190,9 +190,9 @@
   </url>
   <url>
     <loc>https://itsalix.fr/pourquoi-chatgpt-ne-parle-pas-de-votre-entreprise</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <image:image><image:loc>https://itsalix.fr/images/pourquoi-chatgpt-ne-parle-pas.jpg</image:loc></image:image>
-    <!-- texte:cc672eb39e4c -->
+    <!-- texte:7d69d9d0bcab -->
   </url>
   <url>
     <loc>https://itsalix.fr/seo-et-geo-ce-qui-change</loc>
@@ -211,5 +211,23 @@
     <lastmod>2026-12-01</lastmod>
     <image:image><image:loc>https://itsalix.fr/images/visible-dans-les-ia-avant-noel.jpg</image:loc></image:image>
     <!-- texte:fb36ec64296c -->
+  </url>
+  <url>
+    <loc>https://itsalix.fr/chatgpt-idees-cadeaux-comment-l-ia-choisit</loc>
+    <lastmod>2026-12-15</lastmod>
+    <image:image><image:loc>https://itsalix.fr/images/chatgpt-idees-cadeaux.jpg</image:loc></image:image>
+    <!-- texte:f4113bcf658e -->
+  </url>
+  <url>
+    <loc>https://itsalix.fr/comparer-sa-visibilite-chatgpt-concurrents</loc>
+    <lastmod>2026-12-15</lastmod>
+    <image:image><image:loc>https://itsalix.fr/images/comparer-visibilite-concurrents.jpg</image:loc></image:image>
+    <!-- texte:c2708ecee380 -->
+  </url>
+  <url>
+    <loc>https://itsalix.fr/horaires-de-fetes-et-ia</loc>
+    <lastmod>2026-12-15</lastmod>
+    <image:image><image:loc>https://itsalix.fr/images/horaires-de-fetes-et-ia.jpg</image:loc></image:image>
+    <!-- texte:55e4c10b7a47 -->
   </url>
 </urlset>
