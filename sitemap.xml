@@ -3,7 +3,7 @@
   <url>
     <loc>https://itsalix.fr/</loc>
     <lastmod>2026-12-29</lastmod>
-    <!-- texte:2fe82bcc5c39 -->
+    <!-- texte:36a0fc53df94 -->
   </url>
   <url>
     <loc>https://itsalix.fr/accompagnements</loc>
@@ -247,5 +247,10 @@
     <lastmod>2026-12-29</lastmod>
     <image:image><image:loc>https://itsalix.fr/images/pare-feu-bloque-google-et-les-ia.jpg</image:loc></image:image>
     <!-- texte:7f0763415d04 -->
+  </url>
+  <url>
+    <loc>https://itsalix.fr/pre-audit</loc>
+    <lastmod>2026-12-29</lastmod>
+    <!-- texte:e529822651d4 -->
   </url>
 </urlset>
