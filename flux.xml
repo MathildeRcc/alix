@@ -7,6 +7,27 @@
   <language>fr-FR</language>
   <atom:link href="https://itsalix.fr/flux.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>Trois critères, zéro garantie : OpenAI dit enfin comment ChatGPT classe les sites</title>
+    <link>https://itsalix.fr/comment-chatgpt-classe-les-sites</link>
+    <guid isPermaLink="true">https://itsalix.fr/comment-chatgpt-classe-les-sites</guid>
+    <pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+    <description>ChatGPT classe les pages web selon trois critères : le rapport avec la question, la fraîcheur de l'information et le but de la personne qui demande. OpenAI l'a écrit fin décembre 2026 dans son centre d'aide, en précisant qu'aucune place n'est garantie. Voici ce que cela change sur votre site, et comment vérifier votre place sans que votre historique fausse le résultat.</description>
+  </item>
+  <item>
+    <title>Une IA réserve chez vous à la place de votre client : votre site la laisse-t-il faire ?</title>
+    <link>https://itsalix.fr/agents-ia-reservent-sur-votre-site</link>
+    <guid isPermaLink="true">https://itsalix.fr/agents-ia-reservent-sur-votre-site</guid>
+    <pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+    <description>Depuis le 7 décembre, Muse, l'agent de Meta, peut ouvrir votre site en Europe, vérifier une disponibilité, remplir un formulaire ou réserver pour son utilisateur. Il le fait surtout pour les rendez-vous et les devis, beaucoup moins pour acheter. Encore faut-il que vos boutons, vos champs et votre pare-feu le laissent passer. Trente minutes suffisent pour le vérifier.</description>
+  </item>
+  <item>
+    <title>Votre pare-feu refuse Google et ChatGPT sans vous le dire : vérifiez-le en 20 minutes</title>
+    <link>https://itsalix.fr/pare-feu-bloque-google-et-les-ia</link>
+    <guid isPermaLink="true">https://itsalix.fr/pare-feu-bloque-google-et-les-ia</guid>
+    <pubDate>Tue, 29 Dec 2026 08:00:00 +0000</pubDate>
+    <description>Un site peut s'afficher normalement chez vous et répondre « accès interdit » aux robots de Google ou de ChatGPT. Le blocage vient alors du pare-feu, de l'hébergeur ou d'une extension de sécurité, pas de robots.txt. Google retire de son index les pages qui répondent 403. Vingt minutes suffisent pour le vérifier.</description>
+  </item>
+  <item>
     <title>« Un cadeau pour papa qui aime le vin » : comment ChatGPT choisit les produits qu'il cite</title>
     <link>https://itsalix.fr/chatgpt-idees-cadeaux-comment-l-ia-choisit</link>
     <guid isPermaLink="true">https://itsalix.fr/chatgpt-idees-cadeaux-comment-l-ia-choisit</guid>
