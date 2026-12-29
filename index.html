@@ -722,9 +722,11 @@ document.querySelectorAll('form[data-w3f]').forEach(function(f){
    var m=fd.get('mail')||fd.get('email');if(m)fd.set('email',m);
    var w=f.querySelector('input[name="wish"]:checked');if(w)fd.set('priorite',w.value);
    fd.set('page',document.title);
+   var o='autre site ou moteur';try{var u=new URL(document.referrer);if(u.host===location.host)o=u.pathname;}catch(x){o='accès direct';}
+   fd.set('page_precedente',o);
    f.dataset.sent='1';
    fetch(EP,{method:'POST',body:fd,headers:{'Accept':'application/json'}}).then(function(r){return r.json();}).then(function(j){if(!j||!j.success){f.dataset.sent='';fail(f);return;}
-    var q=fd.get('formulaire')||'';if(/^Pré-audit/.test(q)&&window.plausible){var o='externe';try{var u=new URL(document.referrer);if(u.host===location.host)o=u.pathname;}catch(x){o='direct';}window.plausible('Pré-audit envoyé',{props:{formulaire:q,origine:o}});}}).catch(function(){f.dataset.sent='';fail(f);});
+    var q=fd.get('formulaire')||'';if(/^Pré-audit/.test(q)&&window.plausible){window.plausible('Pré-audit envoyé',{props:{formulaire:q,origine:o}});}}).catch(function(){f.dataset.sent='';fail(f);});
   },0);
  });
 });
