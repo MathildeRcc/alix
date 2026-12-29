@@ -473,6 +473,7 @@ header{position:relative;z-index:5}
       <div class="why-cta">
         <span class="cx-wrap"><a class="btn btn-navy" href="#preaudit">Recevoir mon pré-audit</a><span class="cx-hair" aria-hidden="true"></span></span>
         <small>Offert et sans engagement. Livré sous 2 jours.</small>
+        <a class="dotlink" href="pre-audit">Voir ce que contient le pré-audit</a>
       </div>
     </div>
     <figure class="sheet" style="margin:0" aria-label="Exemple de rapport de pré-audit">
@@ -722,7 +723,8 @@ document.querySelectorAll('form[data-w3f]').forEach(function(f){
    var w=f.querySelector('input[name="wish"]:checked');if(w)fd.set('priorite',w.value);
    fd.set('page',document.title);
    f.dataset.sent='1';
-   fetch(EP,{method:'POST',body:fd,headers:{'Accept':'application/json'}}).then(function(r){return r.json();}).then(function(j){if(!j||!j.success){f.dataset.sent='';fail(f);}}).catch(function(){f.dataset.sent='';fail(f);});
+   fetch(EP,{method:'POST',body:fd,headers:{'Accept':'application/json'}}).then(function(r){return r.json();}).then(function(j){if(!j||!j.success){f.dataset.sent='';fail(f);return;}
+    var q=fd.get('formulaire')||'';if(/^Pré-audit/.test(q)&&window.plausible){var o='externe';try{var u=new URL(document.referrer);if(u.host===location.host)o=u.pathname;}catch(x){o='direct';}window.plausible('Pré-audit envoyé',{props:{formulaire:q,origine:o}});}}).catch(function(){f.dataset.sent='';fail(f);});
   },0);
  });
 });
