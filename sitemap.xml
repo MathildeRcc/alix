@@ -2,8 +2,8 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://itsalix.fr/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <!-- texte:3234fb7af6ad -->
+    <lastmod>2026-12-29</lastmod>
+    <!-- texte:2fe82bcc5c39 -->
   </url>
   <url>
     <loc>https://itsalix.fr/accompagnements</loc>
@@ -32,8 +32,8 @@
   </url>
   <url>
     <loc>https://itsalix.fr/a-propos</loc>
-    <lastmod>2026-12-22</lastmod>
-    <!-- texte:5ee09ed85064 -->
+    <lastmod>2026-12-29</lastmod>
+    <!-- texte:7dda2f1c30c9 -->
   </url>
   <url>
     <loc>https://itsalix.fr/auteur-mathilde</loc>
@@ -53,22 +53,22 @@
   <url>
     <loc>https://itsalix.fr/blog</loc>
     <lastmod>2026-12-15</lastmod>
-    <!-- texte:028934baff36 -->
+    <!-- texte:a0b7e4dd45a0 -->
   </url>
   <url>
     <loc>https://itsalix.fr/articles</loc>
-    <lastmod>2026-12-15</lastmod>
-    <!-- texte:387aa1197309 -->
+    <lastmod>2026-12-29</lastmod>
+    <!-- texte:03decc4533dc -->
   </url>
   <url>
     <loc>https://itsalix.fr/breves</loc>
-    <lastmod>2026-12-15</lastmod>
-    <!-- texte:9b1a1c967e5d -->
+    <lastmod>2026-12-29</lastmod>
+    <!-- texte:dcae760e7089 -->
   </url>
   <url>
     <loc>https://itsalix.fr/idees-recues</loc>
-    <lastmod>2026-12-15</lastmod>
-    <!-- texte:64ad39e4eeed -->
+    <lastmod>2026-12-29</lastmod>
+    <!-- texte:5de0506b3c98 -->
   </url>
   <url>
     <loc>https://itsalix.fr/mentions-legales</loc>
@@ -229,5 +229,23 @@
     <lastmod>2026-12-15</lastmod>
     <image:image><image:loc>https://itsalix.fr/images/horaires-de-fetes-et-ia.jpg</image:loc></image:image>
     <!-- texte:55e4c10b7a47 -->
+  </url>
+  <url>
+    <loc>https://itsalix.fr/agents-ia-reservent-sur-votre-site</loc>
+    <lastmod>2026-12-29</lastmod>
+    <image:image><image:loc>https://itsalix.fr/images/agents-ia-reservent-sur-votre-site.jpg</image:loc></image:image>
+    <!-- texte:62e148e8af80 -->
+  </url>
+  <url>
+    <loc>https://itsalix.fr/comment-chatgpt-classe-les-sites</loc>
+    <lastmod>2026-12-29</lastmod>
+    <image:image><image:loc>https://itsalix.fr/images/comment-chatgpt-classe-les-sites.jpg</image:loc></image:image>
+    <!-- texte:87e418a7876c -->
+  </url>
+  <url>
+    <loc>https://itsalix.fr/pare-feu-bloque-google-et-les-ia</loc>
+    <lastmod>2026-12-29</lastmod>
+    <image:image><image:loc>https://itsalix.fr/images/pare-feu-bloque-google-et-les-ia.jpg</image:loc></image:image>
+    <!-- texte:7f0763415d04 -->
   </url>
 </urlset>
